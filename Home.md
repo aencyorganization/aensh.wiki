@@ -23,14 +23,14 @@
 - Sistema de Comandos 0.2
 - Sistema de Prompt Customizado 0.1
 
-----> 0.2.1
+----> 0.3
 - Sistema de Comandos 0.3
 - Sistema de Prompt Customizado 0.2
 - Repositório Github Melhorado
 - Melhora na Estrutura de Arquivos
 - Comandos Novos: ls
 
-----> 0.3 “Golden”
+----> 0.4 “Golden”
 - Sistema de Comandos 0.4
 - Sistema de Prompt Customizado 0.3
 - Comandos Novos: rm, rnm, mkdir, mkfile
@@ -39,7 +39,7 @@
 - Melhoras na Segurança
 - Safemode 0.1
 
-----> 0.4 “Golden”
+----> 0.5 “Golden”
 - Sistema de Comandos 0.5
 - Sistema de Prompt Customizado 0.4
 - Remoção dos PatchIDs
@@ -48,17 +48,29 @@
 - Diretório do Usuário (/usr/)
 - Diretório "/app/" removido.
 
-----> 0.5
+----> 0.6
 - Linguagem Alterada pra C++
 - Sistema de Comandos 0.6
 - Sistema de Prompt Customizado 0.5
 - Estrutura de Arquivos Atualizada
-----> 0.6 “Master”
+
+----> 0.7 “Master”
 - Estrutura de Arquivos Atualizada
-- Sistema de Prompt Customizado 0.6 +
+- Sistema de Prompt Customizado 0.6
 - Sistema de Comandos 0.7 +
-- Integração FZF + Autocomplete com <pkb>TAB</pkb>
+- Integração FZF + Autocomplete com <kbd>TAB</kbd>
 - Criação da Wiki e Reconstrução do Changelog
+- Cores ao Digitar Comando
+- Novas Funções (9)
+- Remoção Temporária de Todos os Comandos Antigos
+- Suporte pra Plugins
+- Suporte pra Comandos Personalizados
+- Sistema de Histórico
+- Movimentação com Setinhas (<kbd>↑</kbd> <kbd>↓</kbd> <kbd>←</kbd> <kbd>→</kbd>)
+- Sistema de Aliases
+- Cores em Mensagens
+- Mensagem de Saída Inteligente
+- Sistema de Mensagem de Inicialização Customizado
 </details>
 
 ***
