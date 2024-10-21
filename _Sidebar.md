@@ -1,4 +1,1 @@
-k
-k
-k
-k
+© Aency, todos os direitos reservados.
