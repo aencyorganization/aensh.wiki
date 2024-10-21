@@ -6,6 +6,9 @@
 > [!TIP]
 > Você também poderá encontrar mais informações no [README](https://github.com/aencyproject/aencyaensh/), encontrado na página inicial do repositório.
 ***
+<details>
+<summary>Changelog</summary>
+
 ----> 0.1 “Initial”
 - Sistema de Comandos 0.1
 - Comandos Novos: exit
@@ -18,15 +21,18 @@
 - Repositório Github
 - Estrutura de Arquivos Avançadas
 - Sistema de Comandos 0.2
+- Sistema de Prompt Customizado 0.1
 
 ----> 0.2.1
 - Sistema de Comandos 0.3
+- Sistema de Prompt Customizado 0.2
 - Repositório Github Melhorado
 - Melhora na Estrutura de Arquivos
 - Comandos Novos: ls
 
 ----> 0.3 “Golden”
 - Sistema de Comandos 0.4
+- Sistema de Prompt Customizado 0.3
 - Comandos Novos: rm, rnm, mkdir, mkfile
 - Repositório Github Melhorado
 - Correção de Pequenos Bugs
@@ -35,17 +41,26 @@
 
 ----> 0.4 “Golden”
 - Sistema de Comandos 0.5
-- Sistema de Custom Prompt 1.0
+- Sistema de Prompt Customizado 0.4
 - Remoção dos PatchIDs
 - Estrutura de Arquivos Melhorada
 - Comandos novos: quit, byebye, adeus, getout
 - Diretório do Usuário (/usr/)
 - Diretório "/app/" removido.
 
-----> 0.5 “Golden”
+----> 0.5
+- Linguagem Alterada pra C++
+- Sistema de Comandos 0.6
+- Sistema de Prompt Customizado 0.5
+- Estrutura de Arquivos Atualizada
+----> 0.6 “Master”
+- Estrutura de Arquivos Atualizada
+- Sistema de Prompt Customizado 0.6 +
+- Sistema de Comandos 0.7 +
+- Integração FZF + Autocomplete com <pkb>TAB</pkb>
+- Criação da Wiki e Reconstrução do Changelog
+</details>
 
-
-
-----> 0.6
 ***
-![alien-talking](https://github.com/user-attachments/assets/b0d8e5d3-d4e3-4339-ac17-681925490fa4)
+
+![alien-talking](https://github.com/user-attachments/assets/98545c87-e0f9-49a3-bb63-ce7bc6b43aa0)
