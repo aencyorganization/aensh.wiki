@@ -1,1 +1,1 @@
-© Aency, todos os direitos reservados.
+© Aency. Todos os direitos reservados.
